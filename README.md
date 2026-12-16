@@ -1,8 +1,8 @@
 # Rīgas SECAP 2022–2030 vidusposma pārskats – vietne
 
-Statiska vietne GitHub Pages publicēšanai. Rāda SECAP2030 vidusposma pārskatu: CO₂ emisijas, 22 mērķu izpildi, 65 rādītājus (2020–2025), 47 pasākumus, sektoru izaicinājumus un nākamos soļus, kā arī atvērto datu lejupielādes.
+Statiska vietne GitHub Pages publicēšanai. Atspoguļo SECAP2030 vidusposma pārskatu par periodu no 2020.-2025. gadam: CO₂ emisijas, 22 mērķu izpildi, 65 rādītājus (2020–2025), 47 pasākumus, sektoru izaicinājumus un nākamos soļus, kā arī atvērto datu lejupielādes.
 
-**Statuss:** gala versija (2026. gada oktobris). Saturs atbilst gala pārskatam un rādītāju tabulai.
+**Statuss:** Gala versija sagatavota 2026. gada oktobrī. Saturs atbilst gala pārskatam un rādītāju tabulai.
 
 ## Struktūra
 
@@ -20,15 +20,6 @@ Statiska vietne GitHub Pages publicēšanai. Rāda SECAP2030 vidusposma pārskat
 | `build/build.py` | Skripts, kas no avota datnēm izveido `assets/data.js` un `dati/` |
 
 Vietne darbojas arī lokāli – atveriet `index.html` pārlūkā.
-
-## Publicēšana GitHub Pages
-
-1. GitHub izveidojiet jaunu publisku repozitoriju, piem. `riga-secap-vidusposms`.
-2. Augšupielādējiet visu šīs mapes saturu (**Add file → Upload files**, ievelciet visas datnes un mapes, arī `.nojekyll`).
-3. **Settings → Pages → Build and deployment**: Source – *Deploy from a branch*, Branch – `main`, mape `/ (root)`. Saglabājiet.
-4. Pēc 1–2 minūtēm vietne būs pieejama: `https://<lietotājvārds>.github.io/riga-secap-vidusposms/`.
-
-Vēlāk repozitoriju var nodot REA kontam (**Settings → Transfer ownership**) un piesaistīt savu domēnu (**Settings → Pages → Custom domain**).
 
 ## Satura atjaunošana
 
